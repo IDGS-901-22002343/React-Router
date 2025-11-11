@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Página HTML básica" />
+    <title>Página básica</title>
+    <style>
+      :root { color-scheme: light dark; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; line-height: 1.5; }
+      main { max-width: 72ch; margin: 10vh auto; padding: 0 16px; }
+      h1 { font-size: 2rem; margin-bottom: .5rem; }
+      p { margin-top: 0; color: #555; }
+      a { color: #0b5fff; }
+      footer { margin-top: 3rem; font-size: .9rem; color: #666; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Hola, mundo</h1>
+      <p>Este es un documento HTML5 básico independiente.</p>
+      <ul>
+        <li>Codificación: UTF-8</li>
+        <li>Responsive con meta viewport</li>
+        <li>Estilos mínimos embebidos</li>
+      </ul>
+      <p>
+        Puedes volver al índice principal en <code>index.html</code> si estás usando la app de React.
+      </p>
+      <footer>
+        &copy; <span id="year"></span>
+      </footer>
+    </main>
+    <script>
+      // JS mínimo de ejemplo
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
